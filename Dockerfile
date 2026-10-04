@@ -8,4 +8,4 @@ RUN pnpm install --frozen-lockfile
 RUN pnpm build-keycloak-theme
 
 FROM scratch
-COPY --from=build /app/dist_keycloak/keycloak-theme-for-kc-all-other-versions.jar .
+COPY --from=build /app/dist_keycloak/keycloak-theme-for-kc-all-other-versions.jar ./playlist-thing-theme.jar
